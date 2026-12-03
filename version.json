@@ -1,0 +1,14 @@
+{
+  "android": {
+    "version": "1.0.2",
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.0.2/MG-Abou-Salama-1.0.2.apk",
+    "sha256": "a7b21cce468bd8ecc0506e9403a09b6f39a3d5b0db952af25e43ff5f0c98a961",
+    "notes": "تحديث 1.0.2: إشعارات التحديث داخل البرنامج"
+  },
+  "windows": {
+    "version": "1.0.2",
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.0.2/MG-Abou-Salama-Setup-1.0.2.exe",
+    "sha256": "c7109bbe105fb8408f230f721f49dc4373ac5dd0464d57759065dcf82de7f677",
+    "notes": "تحديث 1.0.2: إشعارات التحديث داخل البرنامج"
+  }
+}
