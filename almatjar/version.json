@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "notes": "اول اصدار: تصميم موبايل انضف، دخول جوجل جوه التطبيق، تحديث تلقائي، وشاشة خطأ بدل الشاشة البيضا.",
+  "android": {
+    "versionCode": 2,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.1/almatjar-1.0.1.apk",
+    "sha256": "3c1473eb9e521dd9af2cd1314e69d47da09749d7427189cfa1569306a1d66fad"
+  },
+  "web": {
+    "build": 1,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-1/web-1.zip",
+    "sha256": "4703b3ad0bf86d6a5dca984fa5c81036059ea08fdfdf1541a348ccdc11563570",
+    "minNativeBuild": 1
+  }
+}
