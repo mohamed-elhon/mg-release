@@ -1,15 +1,15 @@
 {
-  "version": "1.0.3",
-  "notes": "صفحة دخول جديدة (بريد، نسيت كلمة المرور، جوجل، حساب جديد)، لوحة التحكم للمدير فقط، نسخ احتياطي واستعادة وإعادة ضبط، رفع شعار المتجر.",
+  "version": "1.0.4",
+  "notes": "إصلاح عدم ظهور الطلبات والمشتركين في لوحة التحكم، وإظهار رسالة خطأ واضحة لو القراءة فشلت.",
   "android": {
-    "versionCode": 4,
-    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.3/almatjar-1.0.3.apk",
-    "sha256": "fba2e17b46d6ac2a69e40d87374b158216602b5fb940ff20561f171bd0b4b270"
+    "versionCode": 5,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.4/almatjar-1.0.4.apk",
+    "sha256": "54ebe7428b30bf0c051e35ac964081f4a9a13922123b9bd79d46624c2c6d0e38"
   },
   "web": {
-    "build": 3,
-    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-3/web-bundle.zip",
-    "sha256": "bd2e295327211a041f19807375c39e06eae7d358578416fc4bd2a71986f81292",
+    "build": 4,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-4/web-bundle.zip",
+    "sha256": "5d4532e017ccb8c3a2961a16a33038067ef1577d5e7f315b7eebc27402ad27e3",
     "minNativeBuild": 4
   }
 }
