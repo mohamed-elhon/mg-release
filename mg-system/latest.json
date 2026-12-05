@@ -1,6 +1,6 @@
 {
-  "version": "1.5.5",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mg-system-1.5.5/MG-Systems-Update-v1.5.5.zip",
-  "sha256": "fdf1633a0d9ac6fb28eaefb4ddcb5cb8d0dbbe619de6e92d0da9fff14deb4a4c",
-  "notes": "تحديث 1.5.5: تحديث تلقائي وإصلاح شاشة الانتظار"
+  "version": "1.5.6",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mg-system-1.5.6/MG-Systems-Update-v1.5.6.zip",
+  "sha256": "b666e4ed8f52aaf947928e6a09ea44f96c1a0e15e2246f9b7519ae48fd354676",
+  "notes": "تحديث 1.5.6: تغيير الاسم الظاهر، تغيير شعار البرنامج، والتحكم في عناصر الفاتورة المطبوعة"
 }
