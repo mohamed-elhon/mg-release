@@ -1,15 +1,15 @@
 {
-  "version": "1.0.2",
-  "notes": "اصلاح تسجيل الدخول بجوجل جوه التطبيق، مع نفس تحسينات 1.0.1: تصميم موبايل انضف، تحديث تلقائي، وشاشة خطأ بدل الشاشة البيضا.",
+  "version": "1.0.3",
+  "notes": "صفحة دخول جديدة (بريد، نسيت كلمة المرور، جوجل، حساب جديد)، لوحة التحكم للمدير فقط، نسخ احتياطي واستعادة وإعادة ضبط، رفع شعار المتجر.",
   "android": {
-    "versionCode": 3,
-    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.2/almatjar-1.0.2.apk",
-    "sha256": "918cce6cb7f8db25bdde34dc84bd748d05e13e2b5602065fef767fb2af65e12e"
+    "versionCode": 4,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.3/almatjar-1.0.3.apk",
+    "sha256": "fba2e17b46d6ac2a69e40d87374b158216602b5fb940ff20561f171bd0b4b270"
   },
   "web": {
-    "build": 2,
-    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-2/web-bundle.zip",
-    "sha256": "bb11182e08c039d0d4d0f896246dd5cd2a511b8583e9b435f69931a3edd5c722",
-    "minNativeBuild": 3
+    "build": 3,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-3/web-bundle.zip",
+    "sha256": "bd2e295327211a041f19807375c39e06eae7d358578416fc4bd2a71986f81292",
+    "minNativeBuild": 4
   }
 }
