@@ -1,15 +1,15 @@
 {
-  "version": "1.0.5",
-  "notes": "إصلاح جوهري: الطلبات والمشتركين كانوا بيتم حفظهم على الموبايل بس ومش بيوصلوا لقاعدة البيانات. دلوقتي بيتحفظوا فعلاً، ولو الإرسال فشل تظهر رسالة للعميل.",
+  "version": "1.0.6",
+  "notes": "نسخة حماية: بتحفظ نسخة من الطلبات والمشتركين المحفوظين على الموبايل وبتمكّنك تصدّرها ملف من لوحة التحكم. مش بترفع حاجة لقاعدة البيانات.",
   "android": {
-    "versionCode": 6,
-    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.5/almatjar-1.0.5.apk",
-    "sha256": "ddc014957ae0640c3d41b2e0ff1238baa7e6bce2a143eaf5236f9c64c012c334"
+    "versionCode": 7,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.6/almatjar-1.0.6.apk",
+    "sha256": "89dfffd0a6415ac2a73161d0cd8130dbcea5b64344a9cdb81e24440591fe7ad4"
   },
   "web": {
-    "build": 5,
-    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-5/web-bundle.zip",
-    "sha256": "b4153c7162ade34cd32883fec932435c27460c9c6a1c9d8ebf549622bc979745",
+    "build": 6,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-6/web-bundle.zip",
+    "sha256": "dcab03931ba0539091b13351c7e349d22a60a25b99157d30b48e620650486e25",
     "minNativeBuild": 4
   }
 }
