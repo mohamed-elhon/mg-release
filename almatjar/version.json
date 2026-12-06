@@ -1,15 +1,15 @@
 {
-  "version": "1.0.4",
-  "notes": "إصلاح عدم ظهور الطلبات والمشتركين في لوحة التحكم، وإظهار رسالة خطأ واضحة لو القراءة فشلت.",
+  "version": "1.0.5",
+  "notes": "إصلاح جوهري: الطلبات والمشتركين كانوا بيتم حفظهم على الموبايل بس ومش بيوصلوا لقاعدة البيانات. دلوقتي بيتحفظوا فعلاً، ولو الإرسال فشل تظهر رسالة للعميل.",
   "android": {
-    "versionCode": 5,
-    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.4/almatjar-1.0.4.apk",
-    "sha256": "54ebe7428b30bf0c051e35ac964081f4a9a13922123b9bd79d46624c2c6d0e38"
+    "versionCode": 6,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.5/almatjar-1.0.5.apk",
+    "sha256": "ddc014957ae0640c3d41b2e0ff1238baa7e6bce2a143eaf5236f9c64c012c334"
   },
   "web": {
-    "build": 4,
-    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-4/web-bundle.zip",
-    "sha256": "5d4532e017ccb8c3a2961a16a33038067ef1577d5e7f315b7eebc27402ad27e3",
+    "build": 5,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-5/web-bundle.zip",
+    "sha256": "b4153c7162ade34cd32883fec932435c27460c9c6a1c9d8ebf549622bc979745",
     "minNativeBuild": 4
   }
 }
