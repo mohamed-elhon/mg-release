@@ -1,15 +1,15 @@
 {
-  "version": "1.0.6",
-  "notes": "نسخة حماية: بتحفظ نسخة من الطلبات والمشتركين المحفوظين على الموبايل وبتمكّنك تصدّرها ملف من لوحة التحكم. مش بترفع حاجة لقاعدة البيانات.",
+  "version": "1.0.7",
+  "notes": "حالة الطلب بقت واحدة في اللوحة وعند العميل، وسجل تغييرات الحالة ظاهر للعميل. تبويب جديد للمستخدمين المسجلين، وصندوق اختياري في التسجيل للاشتراك في النشرة.",
   "android": {
-    "versionCode": 7,
-    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.6/almatjar-1.0.6.apk",
-    "sha256": "89dfffd0a6415ac2a73161d0cd8130dbcea5b64344a9cdb81e24440591fe7ad4"
+    "versionCode": 8,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-1.0.7/almatjar-1.0.7.apk",
+    "sha256": "0024bfd0b1385e2db4889b0d29887eb588ed1115f63a6fa2e99e95548b13d9c8"
   },
   "web": {
-    "build": 6,
-    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-6/web-bundle.zip",
-    "sha256": "dcab03931ba0539091b13351c7e349d22a60a25b99157d30b48e620650486e25",
+    "build": 7,
+    "url": "https://github.com/mohamed-elhon/mg-release/releases/download/almatjar-web-7/web-bundle.zip",
+    "sha256": "4a85dd0aeb604565e764bf6c563bd5c017069886222cbfdf893ff24c39a8229a",
     "minNativeBuild": 4
   }
 }
