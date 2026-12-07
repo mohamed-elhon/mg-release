@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "versionCode": 23,
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.2.1/MG-Abo-Salama-1.2.1.apk",
-  "sha256": "e426c0ff3e124e5415b02b969a975e29b6881c850d9af8af483a008a89275ac0",
-  "notes": "تنظيف كامل لكود النسخة القديمة، مفيش أي حذف في التطبيق، وتحسين أسماء الأعمدة في باقي الوحدات. الفاتورة وسند التحصيل بيحفظوا بنفس شكل الويب."
+  "version": "1.2.2",
+  "versionCode": 24,
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.2.2/MG-Abo-Salama-1.2.2.apk",
+  "sha256": "15ace5f811cb991b300a86e6fe64a622b363d360caf24812bec1a7ca79d7df01",
+  "notes": "فحص عرض آلي لكل الشاشات، وإصلاح مشكلة كانت ممكن توقف شاشة فاتورة جديدة لو فايربيز اتأخر في التهيئة."
 }
