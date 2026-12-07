@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "versionCode": 20,
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.1.0/MG-Abou-Salama-1.1.0.apk",
-  "sha256": "1f75cf4adc2545cfe276c27088b487ee10147b3fd337e187725a1f13f45bd993",
-  "notes": "النسخة الأولى المبنية على قاعدة بياناتك: قائمة الفواتير وفتح الفاتورة بأصنافها، معاينة فاتورة جديدة، العملاء، التحصيلات، الموردين، الأصناف، والخزائن. للقراءة فقط."
+  "version": "1.2.0",
+  "versionCode": 22,
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.2.0/MG-Abo-Salama-1.2.0.apk",
+  "sha256": "a3c8b8596396423ea08d0d356fbe3345afde18584422409e95fb8fdc84bb365f",
+  "notes": "نسخة كاملة: فاتورة جديدة وسند تحصيل بيحفظوا فعلاً في قاعدة بياناتك بنفس شكل الويب، مع العملاء والموردين والأصناف والخزائن وباقي الوحدات، وفحص تحديث بيتأكد من البصمة قبل التثبيت."
 }
