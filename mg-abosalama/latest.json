@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "versionCode": 22,
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.2.0/MG-Abo-Salama-1.2.0.apk",
-  "sha256": "a3c8b8596396423ea08d0d356fbe3345afde18584422409e95fb8fdc84bb365f",
-  "notes": "نسخة كاملة: فاتورة جديدة وسند تحصيل بيحفظوا فعلاً في قاعدة بياناتك بنفس شكل الويب، مع العملاء والموردين والأصناف والخزائن وباقي الوحدات، وفحص تحديث بيتأكد من البصمة قبل التثبيت."
+  "version": "1.2.1",
+  "versionCode": 23,
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.2.1/MG-Abo-Salama-1.2.1.apk",
+  "sha256": "e426c0ff3e124e5415b02b969a975e29b6881c850d9af8af483a008a89275ac0",
+  "notes": "تنظيف كامل لكود النسخة القديمة، مفيش أي حذف في التطبيق، وتحسين أسماء الأعمدة في باقي الوحدات. الفاتورة وسند التحصيل بيحفظوا بنفس شكل الويب."
 }
