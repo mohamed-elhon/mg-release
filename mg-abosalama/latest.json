@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
-  "versionCode": 25,
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.3.0/MG-Abo-Salama-1.3.0.apk",
-  "sha256": "68346a0c6bdabbcbf70eb88480186a1f7072a679e08205384bcc857a2cea96ce",
-  "notes": "1.3.0: تصميم جديد بالكامل · مصروفات ورد نقدي · سندات سداد الموردين من أكثر من خزنة · استرداد من المورد · سداد فاتورة شراء من دفعة مقدمة · طريقة الدفع المفضلة للعميل · ترتيب العملاء بالرصيد · تنبيه تحديث جديد",
-  "size": 14273810
+  "version": "1.4.1",
+  "versionCode": 27,
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.4.1/MG-Abo-Salama-1.4.1.apk",
+  "sha256": "5920a2c32aec8167ed9aace6e3c98b796487b1fad0c376b11969dc450701e4d1",
+  "notes": "1.4.1: تعديل فاتورة الشراء · تعديل سند المورد واسترداده",
+  "size": 14617878
 }
