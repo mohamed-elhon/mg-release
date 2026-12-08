@@ -1,8 +1,8 @@
 {
-  "version": "1.4.4",
-  "versionCode": 30,
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.4.4/MG-Abo-Salama-1.4.4.apk",
-  "sha256": "1cc8e18a37adf3d88e950f1d568d9c1223d953919826a2c4a7e20648be6d454b",
-  "notes": "1.4.4: كروت الدخول السريع في شاشة الدخول زي الويب، ورسايل دخول بالعربي",
-  "size": 14634262
+  "version": "1.5.0",
+  "versionCode": 31,
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.5.0/MG-Abo-Salama-1.5.0.apk",
+  "sha256": "c011c533df06657a53af50b9cc3a95b03c9b44527c4d7ab68c978eb1a1c4e107",
+  "notes": "1.5.0: شبكة الأصناف في فاتورة البيع وفاتورة الشراء، سعر الوحدة قابل للتعديل، أسعار العملاء بفئاتها والمخصصة لكل صنف، دفع مختلط في الفواتير والتحصيل، إجمالي النقلة في الشراء، وتخزين مشفّر لبيانات الموظفين",
+  "size": 16387709
 }
