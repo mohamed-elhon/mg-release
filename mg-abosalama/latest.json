@@ -1,8 +1,8 @@
 {
-  "version": "1.4.3",
-  "versionCode": 29,
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.4.3/MG-Abo-Salama-1.4.3.apk",
-  "sha256": "36eb46fb047892dfbf3fb939e00616c8fdf384ac2091815f94dd1cd996bb6360",
-  "notes": "1.4.3: إصلاح التحديث داخل التطبيق — شبكة أبطأ أو محجوبة، إذن التثبيت، ورسائل أوضح",
-  "size": 14617878
+  "version": "1.4.4",
+  "versionCode": 30,
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.4.4/MG-Abo-Salama-1.4.4.apk",
+  "sha256": "1cc8e18a37adf3d88e950f1d568d9c1223d953919826a2c4a7e20648be6d454b",
+  "notes": "1.4.4: كروت الدخول السريع في شاشة الدخول زي الويب، ورسايل دخول بالعربي",
+  "size": 14634262
 }
