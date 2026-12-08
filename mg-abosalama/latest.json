@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "versionCode": 27,
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.4.1/MG-Abo-Salama-1.4.1.apk",
-  "sha256": "5920a2c32aec8167ed9aace6e3c98b796487b1fad0c376b11969dc450701e4d1",
-  "notes": "1.4.1: تعديل فاتورة الشراء · تعديل سند المورد واسترداده",
+  "version": "1.4.3",
+  "versionCode": 29,
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.4.3/MG-Abo-Salama-1.4.3.apk",
+  "sha256": "36eb46fb047892dfbf3fb939e00616c8fdf384ac2091815f94dd1cd996bb6360",
+  "notes": "1.4.3: إصلاح التحديث داخل التطبيق — شبكة أبطأ أو محجوبة، إذن التثبيت، ورسائل أوضح",
   "size": 14617878
 }
