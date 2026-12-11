@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.1.1/QurraSinai-v1.1.1.apk",
-  "sha256": "3cb393f06dad5870af8fcf772cc6ea33c858ce2b68d42e36e0e125c6be76b817",
-  "notes": "إصلاح الصور في كل التطبيق، وتشغيل فيديوهات فيسبوك داخل التطبيق، وظهور وصف الفيديو كاملاً، وإصلاح تشغيل إذاعة القرآن الكريم، والدخول إلى لوحة الإدارة بحساب جوجل."
+  "versionCode": 6,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.1.2/QurraSinai-v1.1.2.apk",
+  "sha256": "6e838b59fba3492b1ae4743fcbca1b405f4ffe107b14a150c72b0378bf528b2a",
+  "notes": "إصلاح جذري لتحميل الصور، والبث يجدّد رابط الإذاعة في كل تشغيل، وشاشة تشخيص جديدة من «عن التطبيق»."
 }
