@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.0.2/QurraSinai-v1.0.2.apk",
+  "sha256": "486636ab1816cf423f74b612c5810330045510ff0656c0763d269122e849a661",
+  "notes": "الجديد: التطبيق يحدّث نفسه من داخله، بتنزيل مباشر وتحقّق من الملف ثم شاشة تثبيت أندرويد."
+}
