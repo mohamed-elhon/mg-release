@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.0.2/QurraSinai-v1.0.2.apk",
-  "sha256": "486636ab1816cf423f74b612c5810330045510ff0656c0763d269122e849a661",
-  "notes": "الجديد: التطبيق يحدّث نفسه من داخله، بتنزيل مباشر وتحقّق من الملف ثم شاشة تثبيت أندرويد."
+  "versionCode": 4,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.1.0/QurraSinai-v1.1.0.apk",
+  "sha256": "53fd73ca0a8f8d8f62a840ea603f6e2950642e2521183dbc882aca74dfa85c1b",
+  "notes": "الجديد: لوحة إدارة داخل التطبيق (طلبات العضوية والأعضاء)، إذاعة القرآن الكريم من القاهرة بالتشغيل في الخلفية، والفيديوهات تعمل داخل التطبيق."
 }
