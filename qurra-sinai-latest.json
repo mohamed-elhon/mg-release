@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.3",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.1.3/QurraSinai-v1.1.3.apk",
-  "sha256": "ff5744c6df65f76f5cbde0f60ac0a00f745b6743484393a971cb0ec4effebc75",
-  "notes": "إصلاح تشغيل الإذاعة بمتابعة تحويل البث، وفيديوهات فيسبوك تُفتح في مشغل فيسبوك داخل التطبيق، وعدّاد للصور في شاشة التشخيص."
+  "versionCode": 8,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.2.0/QurraSinai-v1.2.0.apk",
+  "sha256": "4f2a29fe5f8efb5d14982624468fc2ab94a5a260676843f20b223d2949c8d6d4",
+  "notes": "لوحة الإدارة كاملة داخل التطبيق: نشر الأخبار والفعاليات وأعضاء المجلس والفيديوهات والألبومات، ورسائل الزوار، وإعدادات الموقع، وتثبيت القسم أعلى الواجهة."
 }
