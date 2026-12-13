@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.3.0",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.3.0/QurraSinai-v1.3.0.apk",
-  "sha256": "a3c76387ffa0ebb082a698b6aed2ea45ca535b2acbc9d4bc919835c8cb1a879d",
-  "notes": "إضافة قسمَي القراء والمحفظين المعتمدين ومراكز التحفيظ المعتمدة داخل التطبيق مع البحث والتصفية حسب المنطقة."
+  "versionCode": 10,
+  "versionName": "1.3.1",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.3.1/QurraSinai-v1.3.1.apk",
+  "sha256": "8ebdd7d46b650be80d6982354b056495966b6bdd241860e722a6e78c9496d683",
+  "notes": "إصلاح محرر مجلس الإدارة داخل التطبيق حتى لا يظهر أو يُعدَّل أو يُحذف منه أي سجل من دليل القراء المعتمدين أو مراكز التحفيظ."
 }
