@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.4.0/QurraSinai-v1.4.0.apk",
-  "sha256": "e99fbade75c3644a09b952a415b39cd83c89311845ab24376140ec12affbf769",
-  "notes": "إضافة زر مشاركة للأخبار والفيديوهات وصور الألبومات والقراء المعتمدين ومراكز التحفيظ، مع رابط الصفحة المناسبة على الموقع."
+  "versionCode": 12,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.5.0/QurraSinai-v1.5.0.apk",
+  "sha256": "69752d0ec07f909be7c35d32c357722a7e3dfa828faa620acfed0fc18d93a6ab",
+  "notes": "مشاركة الأخبار والفيديوهات والصور والقراء المعتمدين بروابط تفتح صفحتها على الموقع، وتحديث ألوان التطبيق وخطوطه بما يوافق تصميم الموقع الجديد."
 }
