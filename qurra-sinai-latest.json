@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.5.0/QurraSinai-v1.5.0.apk",
-  "sha256": "69752d0ec07f909be7c35d32c357722a7e3dfa828faa620acfed0fc18d93a6ab",
-  "notes": "مشاركة الأخبار والفيديوهات والصور والقراء المعتمدين بروابط تفتح صفحتها على الموقع، وتحديث ألوان التطبيق وخطوطه بما يوافق تصميم الموقع الجديد."
+  "versionCode": 13,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.6.0/QurraSinai-v1.6.0.apk",
+  "sha256": "ac8f67b23b9086924254a1b53fe11c2d6256565422a3c65a5cd6be55a27e57de",
+  "notes": "تصميم جديد للواجهة والشريط السفلي ودليل القراء، مع شاشة بداية تحمل شعار النقابة وتوقيع تصميم محمد جمعه."
 }
