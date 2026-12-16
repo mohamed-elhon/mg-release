@@ -1,6 +1,6 @@
 {
-  "version": "0.21.4",
-  "versionCode": 39,
-  "notes": "اتصلح دخول الطالب: بيسأل على بياناته مرة واحدة، والجهاز الجديد بيتفعّل من عند المستر.",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/tutor-v0.21.4-33/app-gomaa-release.apk"
+  "version": "0.22.0",
+  "versionCode": 40,
+  "notes": "اتصلح التبديل بين المستر والطالب على نفس التليفون، وبيانات الطالب بقت تفضل مكانها.",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/tutor-v0.22.0-35/app-gomaa-release.apk"
 }
