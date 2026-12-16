@@ -1,6 +1,6 @@
 {
-  "version": "0.20.0",
-  "versionCode": 31,
-  "notes": "شكل جديد للتطبيق، ودخول الطالب بقى باسم مستخدم وكلمة سر بدل الكود.",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/tutor-v0.20.0-27/app-gomaa-release.apk"
+  "version": "0.20.1",
+  "versionCode": 32,
+  "notes": "بصلّح دخول الطالب، وبقى بيقولك سبب المشكلة بدل رسالة واحدة.",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/tutor-v0.20.1-28/app-gomaa-release.apk"
 }
