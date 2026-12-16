@@ -1,6 +1,6 @@
 {
-  "version": "0.20.3",
-  "versionCode": 34,
-  "notes": "شاشة الطالب بقت كاملة: خروج وفيديوهات المدرّس وكارت عن التطبيق، والهيدر اتظبط.",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/tutor-v0.20.3-29/app-gomaa-release.apk"
+  "version": "0.21.1",
+  "versionCode": 36,
+  "notes": "التطبيق بقى بنفسجي، وفيديوهات المدرّس بتوصل للطالب، وكروت الفيديو زي الصورة.",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/tutor-v0.21.1-30/app-gomaa-release.apk"
 }
