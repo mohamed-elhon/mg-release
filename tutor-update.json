@@ -1,6 +1,6 @@
 {
-  "version": "0.22.0",
-  "versionCode": 40,
-  "notes": "اتصلح التبديل بين المستر والطالب على نفس التليفون، وبيانات الطالب بقت تفضل مكانها.",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/tutor-v0.22.0-35/app-gomaa-release.apk"
+  "version": "0.22.1",
+  "versionCode": 41,
+  "notes": "اتصلح سبب اختفاء بيانات الطالب، والتطبيق بقى بيقولك لو القواعد مش متظبطة.",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/tutor-v0.22.1-36/app-gomaa-release.apk"
 }
