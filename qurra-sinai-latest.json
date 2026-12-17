@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.8.0/QurraSinai-v1.8.0.apk",
-  "sha256": "a9000a6c1463a61042852c047e4f4da2222cfbfc58ac6cd31bf192174eb0e4a3",
-  "notes": "لوحة التحكم بقت ألوان وأيقونات أوضح، وإضافة الخبر مابقتش تعلّق التطبيق، والمثبّت بيطلع الأول، وبيقولك الخبر اتحفظ ولا لأ."
+  "versionCode": 16,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.8.1/QurraSinai-v1.8.1.apk",
+  "sha256": "eafe3e11a97ae46ca7169eae6a9d2bceba6104337ed2f98650306151beb00b6b",
+  "notes": "قائمة المزيد بقت كروت ملوّنة بأيقونات، ومشغل إذاعة القرآن شكله اتغيّر وبقى واضح لو البث شغّال أو بيحمّل أو واقف، وفي لوحة الإدارة قسم جديد للدليل المعتمد."
 }
