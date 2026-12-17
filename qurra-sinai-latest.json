@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.7.0/QurraSinai-v1.7.0.apk",
-  "sha256": "7295ea51a7681370ecbf37446543c09d33bc6eba93e6d42fa83489781635f085",
-  "notes": "تصميم جديد بهوية خضراء وذهبية، شاشة تحميل مستقلة، عودة محتوى الرئيسية كاملاً، وزر اتصال في بطاقات القراء والمراكز المعتمدة."
+  "versionCode": 15,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/qurra-sinai-v1.8.0/QurraSinai-v1.8.0.apk",
+  "sha256": "a9000a6c1463a61042852c047e4f4da2222cfbfc58ac6cd31bf192174eb0e4a3",
+  "notes": "لوحة التحكم بقت ألوان وأيقونات أوضح، وإضافة الخبر مابقتش تعلّق التطبيق، والمثبّت بيطلع الأول، وبيقولك الخبر اتحفظ ولا لأ."
 }
