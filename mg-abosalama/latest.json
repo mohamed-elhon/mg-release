@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "versionCode": 31,
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.5.0/MG-Abo-Salama-1.5.0.apk",
-  "sha256": "c011c533df06657a53af50b9cc3a95b03c9b44527c4d7ab68c978eb1a1c4e107",
-  "notes": "1.5.0: شبكة الأصناف في فاتورة البيع وفاتورة الشراء، سعر الوحدة قابل للتعديل، أسعار العملاء بفئاتها والمخصصة لكل صنف، دفع مختلط في الفواتير والتحصيل، إجمالي النقلة في الشراء، وتخزين مشفّر لبيانات الموظفين",
-  "size": 16387709
+  "version": "1.5.2",
+  "versionCode": 33,
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/v1.5.2/MG-Abo-Salama-1.5.2.apk",
+  "sha256": "4288f4f7e14b0e1b9dcd7e1086ae28b9eff8ecc2bdc13a37ec2a7c8e577fc4dd",
+  "notes": "1.5.2: تكلفة الصنف بتتسجل على كل سطر في فاتورة البيع عشان تقارير التكلفة والأرباح في الموقع تطلع صح، وفاتورة الشراء بترفض الحفظ وتقول أسماء الأصناف لو مش موجودة في قائمة الأصناف",
+  "size": 15486418
 }
