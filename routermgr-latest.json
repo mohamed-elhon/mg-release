@@ -1,0 +1,7 @@
+{
+ "versionCode": 1,
+ "versionName": "1.0.0",
+ "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/routermgr-v1.0.0/MGRM-v1.0.0.apk",
+ "sha256": "0123bfd11501be148337f963796390bb621cafd31cec5ff9d464048f8916858d",
+ "notes": "أول إصدار من MG Router Manager: يكتشف الراوتر تلقائياً، يفتح صفحته داخل التطبيق مع حفظ بيانات الدخول مشفّرة، يعرض الأجهزة المتصلة، ويقيس سرعة الإنترنت."
+}
