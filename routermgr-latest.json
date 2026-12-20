@@ -1,7 +1,7 @@
 {
- "versionCode": 2,
- "versionName": "1.0.1",
- "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/routermgr-v1.0.1/MGRM-v1.0.1.apk",
- "sha256": "89fd0258cebd32b3440404e7da89c2476dbb8084c11c3d6dee67fec50b06daea",
- "notes": "تحديث 1.0.1: بيانات دخول الراوتر المحفوظة أصبحت مرتبطة بالشبكة نفسها ولا تُعبّأ على شبكة أخرى، وتنبيه ظاهر عندما تُفتح صفحة الراوتر بدون تشفير (http)."
+ "versionCode": 3,
+ "versionName": "1.0.2",
+ "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/routermgr-v1.0.2/MGRM-v1.0.2.apk",
+ "sha256": "e4c50c103236d3e507cb08eac708aca8a89c5cd93a85baa2e43efa398264c9a8",
+ "notes": "تحديث 1.0.2: بيانات الدخول المحفوظة لا تُعبّأ إطلاقاً إذا لم يتعرف التطبيق على الشبكة، وتأكيد إضافي قبل تعبئة كلمة المرور على صفحة بدون تشفير (http)."
 }
