@@ -1,7 +1,7 @@
 {
- "versionCode": 1,
- "versionName": "1.0.0",
- "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/routermgr-v1.0.0/MGRM-v1.0.0.apk",
- "sha256": "0123bfd11501be148337f963796390bb621cafd31cec5ff9d464048f8916858d",
- "notes": "أول إصدار من MG Router Manager: يكتشف الراوتر تلقائياً، يفتح صفحته داخل التطبيق مع حفظ بيانات الدخول مشفّرة، يعرض الأجهزة المتصلة، ويقيس سرعة الإنترنت."
+ "versionCode": 2,
+ "versionName": "1.0.1",
+ "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/routermgr-v1.0.1/MGRM-v1.0.1.apk",
+ "sha256": "89fd0258cebd32b3440404e7da89c2476dbb8084c11c3d6dee67fec50b06daea",
+ "notes": "تحديث 1.0.1: بيانات دخول الراوتر المحفوظة أصبحت مرتبطة بالشبكة نفسها ولا تُعبّأ على شبكة أخرى، وتنبيه ظاهر عندما تُفتح صفحة الراوتر بدون تشفير (http)."
 }
