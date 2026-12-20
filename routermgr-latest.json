@@ -1,7 +1,7 @@
 {
- "versionCode": 3,
- "versionName": "1.0.2",
- "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/routermgr-v1.0.2/MGRM-v1.0.2.apk",
- "sha256": "e4c50c103236d3e507cb08eac708aca8a89c5cd93a85baa2e43efa398264c9a8",
- "notes": "تحديث 1.0.2: بيانات الدخول المحفوظة لا تُعبّأ إطلاقاً إذا لم يتعرف التطبيق على الشبكة، وتأكيد إضافي قبل تعبئة كلمة المرور على صفحة بدون تشفير (http)."
+ "versionCode": 4,
+ "versionName": "1.0.3",
+ "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/routermgr-v1.0.3/MGRM-v1.0.3.apk",
+ "sha256": "7851b74aa2a059c22b6e7eb72b6514e5b6f62532a8e42a4955cde49cf8358172",
+ "notes": "تحديث 1.0.3: إصلاح اختبار السرعة — لا يبقى واقفاً بعد الآن، ولكل مرحلة حد زمني، ورسالة واضحة إذا كانت الشبكة متصلة بدون إنترنت، مع إظهار ما تم قياسه إذا فشل جزء من الاختبار."
 }
