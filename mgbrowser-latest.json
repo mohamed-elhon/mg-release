@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-v1.0.1/MG-Browser-1.0.1.apk",
-  "sha256": "afc1cfefc39208c4c23e4d185d003b8dcf4af194cc5e4af06a6a7ec213b04e98",
-  "notes": "تصحيح روابط الوصول السريع في الصفحة الرئيسية (متجر MG وموقعي)، وفحص التحديثات أصبح يقرأ رقم الإصدار الحالي من التطبيق. نفس المزايا: 1000 تبويب بدون استهلاك ذاكرة، التبويب الجديد لا يحمّل حتى تفتحه، حجب إعلانات ومتتبعات على مستوى الطلب، واجهة عربية بمظهر فاتح وداكن."
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-v1.0.2/MG-Browser-1.0.2.apk",
+  "sha256": "42b4d126748adab91f7913d440386d6b9f09a724710c1c630ef24871bb8fb0a0",
+  "notes": "إصلاح: اختيار تبويب من مدير التبويبات ينقلك إليه فعلاً عند الرجوع، وإغلاق تبويب هناك يزيله من المتصفح. مع روابط الوصول السريع الصحيحة وفحص تحديثات يقرأ إصدارك الحالي."
 }
