@@ -1,7 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.2/MG-Browser-1.0.2-win-x64-setup.exe",
-  "sha256": "f6b091b5a2c666b2e21a31ec8e5ebd168d53519381d8a014c12b909a4e8c87b1",
-  "notes": "شكل كروم بنافذة واحدة وشريط تبويبات هو شريط العنوان، صفحات الإعدادات والسجل والمفضلة والتنزيلات جوه تاب، مثبّت حقيقي مع إزالة، وكلمات مرور مشفّرة بـ DPAPI."
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.3/MG-Browser-1.0.3-win-x64-setup.exe",
+  "sha256": "d08502fd2b8721302ecbe5765544554576b46fc5615cd312b7ab5f9942f66d46",
+  "fullUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.3/MG-Browser-1.0.3-win-x64-full-setup.exe",
+  "fullSha256": "82101ceebd0fdf8118629ff4b29d339ee18fbac8c79a76eb660a4a409c55531d",
+  "notes": "المتصفح يفتح الصفحات الآن: المحرك كان لا يُشغَّل من البرنامج أبدًا. أي فشل يظهر بالعربية مع السبب في engine.log بجانب البرنامج. قائمة MG الخاصة بدل قائمة ويندوز، نقر أوسط للروابط والتبويبات، اختصارات كروم، سحب التبويبات، بحث في الصفحة."
 }
