@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-v1.0.4/MG-Browser-1.0.4.apk",
-  "sha256": "feece81b2e45b10c363cb935ea7b78b5259e698fa8ead05d5c84d88cb210bf0b",
-  "notes": "الحد الأقصى 1000 تبويب أصبح رفضاً واضحاً بدل حذف أقدم تبويب: لا يُفتح تبويب جديد عند الحد وتظهر رسالة تشرح ذلك، ولا يُغلق المتصفح أي تبويب لم تغلقه أنت."
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-v1.0.5/MG-Browser-1.0.5.apk",
+  "sha256": "86f5dad788a54f3164ed0d644bc7560a1bccf6dbc700d4abebda3853b7e428f4",
+  "notes": "MG-Shot اكتمل: تصوير الصفحة كاملة وتصوير منطقة تحددها بالسحب. MG-Downloader: قائمة جودات ورسالة صريحة عند تعذر الحفظ. حفظ التبويبات: موضع التمرير وحالة الصفحة تُحفظ على القرص وتعود عند إعادة الفتح. ملاحظة: رجوع/تقدّم السجل بعد إغلاق كامل للتطبيق لم يُتحقق منه على هاتف حقيقي بعد."
 }
