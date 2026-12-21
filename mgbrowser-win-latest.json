@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.0/MG-Browser-1.0.0-win-x64.exe",
-  "sha256": "781456f8b079b7853c13ff88fff94d29079541ea371ca2f560eb3236e41a2ea1",
-  "notes": "أول إصدار ويندوز: تبويبات بسجلات وحد 1000 بدون حذف، صفحة بداية بمربعاتك، إعدادات كاملة، حجب إعلانات وتتبع، الأدوات الثلاث، وتحديث من داخل البرنامج."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.1/MG-Browser-1.0.1-win-x64.exe",
+  "sha256": "31fab7536b79b67a84d2842418583427eebf1cbf12387fb688a8bb4b50805bf2",
+  "notes": "واجهة موحّدة بلغة MG على كل الشاشات (كبسولات كحلية بإطار ذهبي، شريط عنوان غامق، صفحة خطأ عربية)، ومعها السجل والمفضلة والتنزيلات."
 }
