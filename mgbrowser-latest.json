@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-v1.0.3/MG-Browser-1.0.3.apk",
-  "sha256": "829b1ef38cc51fabdc968f73b5fed76c25f57a0bfb13430a6740de313e26ecab",
-  "notes": "إصلاح الصفحة الرئيسية: صفحة البداية تُعرض داخل المتصفح ولا تُحمَّل كمحرك ويب، ولا يظهر العنوان الداخلي في الشريط. التبويبات التي حفظت العنوان الخاطئ في النسخ السابقة تُصلَّح تلقائياً عند أول فتح."
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-v1.0.4/MG-Browser-1.0.4.apk",
+  "sha256": "feece81b2e45b10c363cb935ea7b78b5259e698fa8ead05d5c84d88cb210bf0b",
+  "notes": "الحد الأقصى 1000 تبويب أصبح رفضاً واضحاً بدل حذف أقدم تبويب: لا يُفتح تبويب جديد عند الحد وتظهر رسالة تشرح ذلك، ولا يُغلق المتصفح أي تبويب لم تغلقه أنت."
 }
