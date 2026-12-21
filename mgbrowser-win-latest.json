@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.3/MG-Browser-1.0.3-win-x64-setup.exe",
-  "sha256": "d08502fd2b8721302ecbe5765544554576b46fc5615cd312b7ab5f9942f66d46",
-  "fullUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.3/MG-Browser-1.0.3-win-x64-full-setup.exe",
-  "fullSha256": "82101ceebd0fdf8118629ff4b29d339ee18fbac8c79a76eb660a4a409c55531d",
-  "notes": "المتصفح يفتح الصفحات الآن: المحرك كان لا يُشغَّل من البرنامج أبدًا. أي فشل يظهر بالعربية مع السبب في engine.log بجانب البرنامج. قائمة MG الخاصة بدل قائمة ويندوز، نقر أوسط للروابط والتبويبات، اختصارات كروم، سحب التبويبات، بحث في الصفحة."
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.4/MG-Browser-1.0.4-win-x64-setup.exe",
+  "sha256": "767bff6e1739d6dad4481ae355e8ce94673afc43a307c0fe076be195554dbf3a",
+  "fullUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.4/MG-Browser-1.0.4-win-x64-full-setup.exe",
+  "fullSha256": "01483c4df2e459b7c3e79b600685a3c5c44363a92fdfa33d7a6d3bf4a4970068",
+  "notes": "الإصدار يظهر في العنوان وفي الشريط وفي القائمة. صفحات الويب تُفتح، وفشل أي صفحة يظهر بالعربية مع السبب، والتشخيص يُكتب في engine.log بجانب البرنامج. قائمة MG الخاصة، نقر أوسط، اختصارات كروم، تعافي تلقائي عند توقف المحرك، والأدوات مفعّلة افتراضيًا."
 }
