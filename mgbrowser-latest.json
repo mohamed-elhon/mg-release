@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-v1.0.2/MG-Browser-1.0.2.apk",
-  "sha256": "42b4d126748adab91f7913d440386d6b9f09a724710c1c630ef24871bb8fb0a0",
-  "notes": "إصلاح: اختيار تبويب من مدير التبويبات ينقلك إليه فعلاً عند الرجوع، وإغلاق تبويب هناك يزيله من المتصفح. مع روابط الوصول السريع الصحيحة وفحص تحديثات يقرأ إصدارك الحالي."
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-v1.0.3/MG-Browser-1.0.3.apk",
+  "sha256": "829b1ef38cc51fabdc968f73b5fed76c25f57a0bfb13430a6740de313e26ecab",
+  "notes": "إصلاح الصفحة الرئيسية: صفحة البداية تُعرض داخل المتصفح ولا تُحمَّل كمحرك ويب، ولا يظهر العنوان الداخلي في الشريط. التبويبات التي حفظت العنوان الخاطئ في النسخ السابقة تُصلَّح تلقائياً عند أول فتح."
 }
