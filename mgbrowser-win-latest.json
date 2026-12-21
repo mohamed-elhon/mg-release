@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.1/MG-Browser-1.0.1-win-x64.exe",
-  "sha256": "31fab7536b79b67a84d2842418583427eebf1cbf12387fb688a8bb4b50805bf2",
-  "notes": "واجهة موحّدة بلغة MG على كل الشاشات (كبسولات كحلية بإطار ذهبي، شريط عنوان غامق، صفحة خطأ عربية)، ومعها السجل والمفضلة والتنزيلات."
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.2/MG-Browser-1.0.2-win-x64-setup.exe",
+  "sha256": "f6b091b5a2c666b2e21a31ec8e5ebd168d53519381d8a014c12b909a4e8c87b1",
+  "notes": "شكل كروم بنافذة واحدة وشريط تبويبات هو شريط العنوان، صفحات الإعدادات والسجل والمفضلة والتنزيلات جوه تاب، مثبّت حقيقي مع إزالة، وكلمات مرور مشفّرة بـ DPAPI."
 }
