@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.4/MG-Browser-1.0.4-win-x64-setup.exe",
-  "sha256": "767bff6e1739d6dad4481ae355e8ce94673afc43a307c0fe076be195554dbf3a",
-  "fullUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.4/MG-Browser-1.0.4-win-x64-full-setup.exe",
-  "fullSha256": "01483c4df2e459b7c3e79b600685a3c5c44363a92fdfa33d7a6d3bf4a4970068",
-  "notes": "الإصدار يظهر في العنوان وفي الشريط وفي القائمة. صفحات الويب تُفتح، وفشل أي صفحة يظهر بالعربية مع السبب، والتشخيص يُكتب في engine.log بجانب البرنامج. قائمة MG الخاصة، نقر أوسط، اختصارات كروم، تعافي تلقائي عند توقف المحرك، والأدوات مفعّلة افتراضيًا."
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.5/MG-Browser-1.0.5-win-x64-setup.exe",
+  "sha256": "6eb33aa0ed6ea07295dd30180e5f3ef2fb97553ffbf85bf903b1796bd37b9877",
+  "fullUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.5/MG-Browser-1.0.5-win-x64-full-setup.exe",
+  "fullSha256": "4e63b9ed283fcf737695a99a2b18b2a782cf34dc0ad13692073e043c0311ad33",
+  "notes": "التبديل بين التبويبات لم يعد يعيد تحميل الصفحة ولا يضيّع مكان القراءة. صفحة تفشل تُحاوَل مرة واحدة ثم تتوقف على رسالة عربية واضحة. زر تنزيل على كل صورة وفيديو، وضغطة واحدة تحفظ ملفًا واحدًا. رسالة WebView2 لا تظهر إلا إذا كان المحرك غير مثبّت فعلًا."
 }
