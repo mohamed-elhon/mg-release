@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.5/MG-Browser-1.0.5-win-x64-setup.exe",
-  "sha256": "6eb33aa0ed6ea07295dd30180e5f3ef2fb97553ffbf85bf903b1796bd37b9877",
-  "fullUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v1.0.5/MG-Browser-1.0.5-win-x64-full-setup.exe",
-  "fullSha256": "4e63b9ed283fcf737695a99a2b18b2a782cf34dc0ad13692073e043c0311ad33",
-  "notes": "التبديل بين التبويبات لم يعد يعيد تحميل الصفحة ولا يضيّع مكان القراءة. صفحة تفشل تُحاوَل مرة واحدة ثم تتوقف على رسالة عربية واضحة. زر تنزيل على كل صورة وفيديو، وضغطة واحدة تحفظ ملفًا واحدًا. رسالة WebView2 لا تظهر إلا إذا كان المحرك غير مثبّت فعلًا."
+  "versionCode": 8,
+  "versionName": "2.0.0",
+  "url": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v2.0.0/MG-Browser-2.0.0-win-x64-setup.exe",
+  "sha256": "17a5a82b8a7644e55352c1c7de67f2a8576f34d89078a3623a73fe73cfcddfe5",
+  "fullUrl": "https://github.com/mohamed-elhon/mg-release/releases/download/mgbrowser-win-v2.0.0/MG-Browser-2.0.0-win-x64-full-setup.exe",
+  "fullSha256": "214633f70adf2fcfbc817377065046aff08b531e89d0109e2de49871e16be77c",
+  "notes": "التبويبات بقت زي كروم: لما ترجع لتبويب قديم مش بيتحمّل من جديد، ومكان القراءة واللي كتبته في أي خانة بيفضل مكانه. البرنامج بيفتح على نفس التبويبات اللي كنت فيها حتى لو اتقفل فجأة. التبديل بين التبويبات فوري وشريط العنوان بيتغيّر مع أول لمسة. شريط العنوان بيقترح من تبويباتك ومفضلتك وسجلك، واللي تفتحه كتير بيطلع الأول. التنزيل بيشتغل على مراحل: تقدر توقفه وتكمّله من مكانه، والتقدّم ظاهر في الشريط السفلي. وأيقونة الموقع في التبويب، وتكبير الصفحة، والطباعة، وF11 لملء الشاشة. ملاحظة بصراحة: مع ١٣ تبويب مفتوح البرنامج بياخد حوالي جيجا من الرام؛ لو حسّيت إنه تقيل على جهازك قول لي."
 }
